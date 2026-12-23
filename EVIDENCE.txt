@@ -1,0 +1,18 @@
+Network for this record: Ethereum Sepolia only
+Chain and chain ID = Ethereum Sepolia 11155111
+Captain public address =
+Buyer public address =
+Second voter public address =
+Game contract =
+INK contract =
+Deployment hash =
+Exchange in / out hashes =
+Metadata URI and token ID =
+Mint hash =
+Sale and transfer hash =
+Confirmed explorer URL =
+Hosted health URL =
+Hosted transaction URL =
+Receiver screenshot =
+Three independent checks =
+Local VM result screenshot (separate from public proof) =

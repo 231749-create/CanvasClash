@@ -1,0 +1,23 @@
+{
+  "name": "Kite over Margalla",
+  "description": "A paper kite above the Margalla Hills for the Islamabad drawing challenge.",
+  "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+  "attributes": [
+    {
+      "trait_type": "Asset type",
+      "value": "Player artwork"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Kites over Islamabad"
+    },
+    {
+      "trait_type": "Medium",
+      "value": "Digital drawing"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Class prototype"
+    }
+  ]
+}
