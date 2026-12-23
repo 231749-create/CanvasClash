@@ -1,0 +1,38 @@
+name: Canvas Clash tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.sol'
+      - '*.mjs'
+      - 'package.json'
+      - '.github/workflows/check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --include=dev --no-audit --no-fund
+      - run: npm test
+      - name: Check the HTTP server
+        run: |
+          node server.mjs &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --fail --retry 6 --retry-connrefused http://127.0.0.1:3000/health
+          curl --fail http://127.0.0.1:3000/art/1
+          curl --fail http://127.0.0.1:3000/demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-demo-receipts
+          path: demo-record.json
+          retention-days: 7
