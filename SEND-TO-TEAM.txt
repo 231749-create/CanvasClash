@@ -1,0 +1,18 @@
+Canvas Clash | Quick check on your PC
+
+Project and instructions
+https://github.com/231749-create/CanvasClash
+
+Full ZIP
+https://github.com/231749-create/CanvasClash/archive/refs/heads/main.zip
+
+Open the Solidity project directly
+https://app.remix.live/?#version=soljson-v0.8.24+commit.e11b9ed9.js&optimize=true&runs=200&evmVersion=shanghai&autoCompile=true&url=https://github.com/231749-create/CanvasClash/blob/main/CanvasClash.sol
+
+1. Open the Remix link in a PC browser. If needed, upload CanvasClash.sol from the extracted ZIP.
+2. Compile with 0.8.24, Shanghai and optimizer 200.
+3. Choose Remix VM and AutoDemo. Set Value to 20 Gwei. Click Deploy once.
+4. In Deployed Contracts, click Call beside passed. Send the group a screenshot showing true.
+
+No wallet or real currency is needed. The demo uses two simulated voters.
+To try every action by hand on one computer, open PRACTICE.md.

@@ -1,0 +1,140 @@
+{
+  "network": "Local Ganache simulation only",
+  "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "game": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+  "ink": "0x66a707a5C93184ea51E6872c21b00ea6cE00C6D9",
+  "pool": "4",
+  "afterSaleBuyerINK": "9",
+  "afterRedemptionBuyerINK": "8",
+  "artwork": {
+    "network": "Local Ganache simulation only",
+    "id": "1",
+    "owner": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+    "collection": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3"
+  },
+  "wallets": [
+    {
+      "network": "Local Ganache simulation only",
+      "wallet": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+      "INK": "7",
+      "artworks": "0"
+    },
+    {
+      "network": "Local Ganache simulation only",
+      "wallet": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+      "INK": "8",
+      "artworks": "1"
+    },
+    {
+      "network": "Local Ganache simulation only",
+      "wallet": "0xA905fBD78f10510b19270ede8Bb10116342089b4",
+      "INK": "0",
+      "artworks": "0"
+    },
+    {
+      "network": "Local Ganache simulation only",
+      "wallet": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+      "INK": "4",
+      "artworks": "0"
+    }
+  ],
+  "transactions": {
+    "setup": {
+      "network": "Local Ganache simulation only",
+      "success": true,
+      "hash": "0x1dc7189377497a9236b8d7642e03196d9017e25b1a965a2a7a7d0a40effdc39a",
+      "block": 1,
+      "gasUsed": "3079630",
+      "from": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+      "to": null,
+      "created": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+      "transfers": [
+        {
+          "asset": "INK",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+          "action": "mint",
+          "amount": "20"
+        },
+        {
+          "asset": "INK",
+          "from": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+          "to": "0x0000000000000000000000000000000000000000",
+          "action": "burn",
+          "amount": "14"
+        }
+      ]
+    },
+    "mint": {
+      "network": "Local Ganache simulation only",
+      "success": true,
+      "hash": "0x93d04e213f505081e0b6d438c81a7a739f0b0d0707c56d21b3896cea1648bf76",
+      "block": 10,
+      "gasUsed": "142987",
+      "from": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+      "to": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+      "created": null,
+      "transfers": [
+        {
+          "asset": "INK",
+          "from": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+          "to": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+          "action": "transfer",
+          "amount": "4"
+        },
+        {
+          "asset": "CLASH",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+          "action": "mint",
+          "tokenId": "1"
+        }
+      ]
+    },
+    "sale": {
+      "network": "Local Ganache simulation only",
+      "success": true,
+      "hash": "0x54ce391c92d6ff0a031ad28aba6a4309712aaec2a3a981d73301bcccdea2b93d",
+      "block": 13,
+      "gasUsed": "77104",
+      "from": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+      "to": "0xCa842624cd3915e39bB43c174AB640eF2d3cC7a3",
+      "created": null,
+      "transfers": [
+        {
+          "asset": "INK",
+          "from": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+          "to": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+          "action": "transfer",
+          "amount": "5"
+        },
+        {
+          "asset": "CLASH",
+          "from": "0xdFf4bac78c7a39F686027e6eAc11bAdfC2740810",
+          "to": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+          "action": "transfer",
+          "tokenId": "1"
+        }
+      ]
+    },
+    "redemption": {
+      "network": "Local Ganache simulation only",
+      "success": true,
+      "hash": "0x62d8849f8724af66a8c7bc2ca7a6e02a92c9e2b77aef0c58c55f1b903c651914",
+      "block": 14,
+      "gasUsed": "45118",
+      "from": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+      "to": "0x66a707a5C93184ea51E6872c21b00ea6cE00C6D9",
+      "created": null,
+      "transfers": [
+        {
+          "asset": "INK",
+          "from": "0xd351534F11AE544F5e8315D6e8603d13efe17d45",
+          "to": "0x0000000000000000000000000000000000000000",
+          "action": "burn",
+          "amount": "1"
+        }
+      ]
+    }
+  }
+}
